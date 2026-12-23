@@ -35,4 +35,4 @@ When the evidence isn't there, say so. A clear refusal is better than a confiden
 
 Python · TypeScript · SQL · FastAPI · Next.js · PostgreSQL · pgvector · MCP · PaddleOCR · YOLO
 
-[Portfolio](https://labdhiamitshah.github.io/) · [LinkedIn](https://www.linkedin.com/in/labdhishahsp) · [Email](mailto:labdhishah102005@gmail.com)
+[Portfolio](https://labdhiamitshah.github.io/) · [LinkedIn](https://www.linkedin.com/in/labdhiamitshah/) · [Email](mailto:labdhishah102005@gmail.com)
