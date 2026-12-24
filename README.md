@@ -17,7 +17,7 @@ I'm most interested in what happens after you call the model: whether the answer
 
 ### Selected Work
 
-- **[Knowledge Assistant](https://github.com/labdhiamitshah/rag)** ([live](https://rag-ivory-phi.vercel.app)): Q&A over PDFs, Word documents and source code that cites the exact passage behind each answer, and declines to answer when the evidence is weak
+- **[Knowledge Assistant](https://github.com/labdhiamitshah/knowledge-assistant)** ([live](https://rag-ivory-phi.vercel.app)): Q&A over PDFs, Word documents and source code that cites the exact passage behind each answer, and declines to answer when the evidence is weak
 - **[VibeReview](https://github.com/labdhiamitshah/VibeReview)** ([live](https://vibereview-production.up.railway.app/)): a GitHub App that reviews pull requests with inline comments, checks every line number against the real diff, and redacts secrets before anything reaches the model
 - **L-Mart** ([live](https://ai-loyalty-chi.vercel.app)): an AI loyalty analytics agent where typed tools, policy code and human approval decide what the model is allowed to do
 - **Document intelligence at Miscot Systems Pvt. Ltd.**: internship work on OCR pipelines with PaddleOCR, YOLO field detection, Aadhaar masking and FastAPI
@@ -35,4 +35,4 @@ When the evidence isn't there, say so. A clear refusal is better than a confiden
 
 Python · TypeScript · SQL · FastAPI · Next.js · PostgreSQL · pgvector · MCP · PaddleOCR · YOLO
 
-[Portfolio](https://labdhiamitshah.github.io/) · [LinkedIn](https://www.linkedin.com/in/labdhiamitshah/) · [Email](mailto:labdhishah102005@gmail.com)
+[Portfolio](https://labdhiamitshah.github.io/) · [LinkedIn](https://www.linkedin.com/in/labdhiamitshah/) · [Email](mailto:labdhiamitshah@gmail.com)
